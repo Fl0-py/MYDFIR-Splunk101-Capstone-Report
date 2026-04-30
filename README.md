@@ -74,7 +74,7 @@ Since the local administrator account and machine were compromised, the first ac
 
 - Investigate the IP address 172.16.0.184 — as per RFC 1918, this is an internal IP address. We therefore need to understand the root cause of the threat's initial access to the organization in order to properly scope the threat before taking action
 - Containment of `FRONTDESK-PC1` by blocking ports at the switch or disconnecting the machine from the network without shutting it down
-- Block IP `157.245.46.190` outbound on the firewall / proxy and block port 9999 on outgoing traffic
+- Block IP `157.245.46.190` outbound-inbound on the firewall / proxy and block port 9999/8888 on ingoiong and outgoing traffic
 - Collection and preservation of all available data (firewall, proxy, endpoint...) to secure evidence, conduct threat hunting, and gather material for post-incident reflection
 - Check other hosts — lateral movement toward the DC is possible
 - Invalidate active sessions for the Ryan.Adams profile and reset the password in a robust manner for all targeted accounts, with particular attention to high-privilege accounts
